@@ -8,6 +8,8 @@ Interested parties being:
 ## Tech stack
 - Sinatra
 - Sequel
+- slim
+- sass
 
 
 ## Services
